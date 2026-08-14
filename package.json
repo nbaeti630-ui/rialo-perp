@@ -1,0 +1,19 @@
+{
+  "name": "rialo-perp",
+  "version": "1.0.0",
+  "description": "Hyperliquid-style perpetual futures DEX on Rialo",
+  "private": true,
+  "workspaces": [
+    "contracts",
+    "engine",
+    "frontend",
+    "backend",
+    "tests"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces",
+    "lint": "npm run lint --workspaces",
+    "clean": "npm run clean --workspaces"
+  }
+}
